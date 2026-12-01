@@ -1,0 +1,29 @@
+QUESTAO 05 - INSCRICOES EM OFICINAS (API RESTful)
+Spring Boot 4.1.2 | Java 21 | Maven | MySQL | Lombok | Swagger (SpringDoc)
+
+COMO RODAR
+1. Ligue o MySQL (usuario e senha em src/main/resources/application.properties).
+   O banco "oficinas" e criado sozinho.
+2. Abra a pasta no IntelliJ (File > Open, escolhendo o pom.xml) e rode CadastroInscricoesApplication.
+3. A API sobe em http://localhost:8081 (porta 8081 para nao brigar com a API de produtos, que usa a 8080).
+4. Swagger: http://localhost:8081/swagger-ui/index.html
+
+ROTAS (base /inscricoes)
+POST   /inscricoes        cadastra (201)
+GET    /inscricoes        lista (200)
+GET    /inscricoes/{id}   busca por id (200 ou 404)
+PUT    /inscricoes/{id}   atualiza (200, 400 ou 404)
+DELETE /inscricoes/{id}   exclui (204 ou 404)
+
+CAMPOS (todos obrigatorios)
+nomeParticipante, email (formato valido), tituloOficina, dataInscricao (AAAA-MM-DD)
+
+EXEMPLO
+{
+  "nomeParticipante": "Ana Souza",
+  "email": "ana.souza@email.com",
+  "tituloOficina": "Introducao ao Spring Boot",
+  "dataInscricao": "2026-11-21"
+}
+
+TESTES: pasta bruno/cadastro-inscricoes-bruno (abrir no Bruno).
