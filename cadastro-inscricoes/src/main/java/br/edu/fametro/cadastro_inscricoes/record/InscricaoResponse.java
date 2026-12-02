@@ -1,4 +1,4 @@
-package br.edu.fametro.cadastro_inscricoes.recorde;
+package br.edu.fametro.cadastro_inscricoes.record;
 
 import br.edu.fametro.cadastro_inscricoes.model.Inscricao;
 

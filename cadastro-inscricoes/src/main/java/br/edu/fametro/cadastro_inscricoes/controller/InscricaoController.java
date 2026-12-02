@@ -1,7 +1,7 @@
 package br.edu.fametro.cadastro_inscricoes.controller;
 
-import br.edu.fametro.cadastro_inscricoes.recorde.InscricaoRequest;
-import br.edu.fametro.cadastro_inscricoes.recorde.InscricaoResponse;
+import br.edu.fametro.cadastro_inscricoes.record.InscricaoRequest;
+import br.edu.fametro.cadastro_inscricoes.record.InscricaoResponse;
 import br.edu.fametro.cadastro_inscricoes.service.InscricaoService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
